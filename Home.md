@@ -12,7 +12,7 @@ Supported Python implementations
 --------------------------------
 
 * CPython 2.7.x - works 
-* PyPy - ?
+* PyPy - works (Tested with PyPy 2.4.0 compatible with PYthon 2.7.8)
 * CPython 3.x - needs some porting effort, because there are lot of things which should be bytes, not strings and lot of things which are unicode.
 
 Hacking
