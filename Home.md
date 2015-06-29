@@ -4,18 +4,18 @@ Ctypescrypto Wiki
 Supported platforms:
 --------------------
 
-*. Linux - tested on i386, amd64 and armhf 
-*. Windows - tested with 32-bit Python and 32-bit OpenSSL running on 64-bit system
-*. MacOS ?
+* Linux - tested on i386, amd64 and armhf 
+* Windows - tested with 32-bit Python and 32-bit OpenSSL running on 64-bit system
+* MacOS ?
 
 Supported Python implementations
 --------------------------------
 
-*. CPython 2.7.x - works 
-*. PyPy - ?
-*. CPython 3.x - needs some porting effort, because there are lot of things which should be bytes, not strings and lot of things which are unicode.
+* CPython 2.7.x - works 
+* PyPy - ?
+* CPython 3.x - needs some porting effort, because there are lot of things which should be bytes, not strings and lot of things which are unicode.
 
 Hacking
 -------
 
-*. [argtypes and restype]
+* [argtypes and restype]
