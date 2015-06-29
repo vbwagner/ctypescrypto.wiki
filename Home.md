@@ -18,4 +18,4 @@ Supported Python implementations
 Hacking
 -------
 
-* [argtypes and restype]
+* [[argtypes and restype]]
