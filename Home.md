@@ -6,7 +6,7 @@ Supported platforms:
 
 * Linux - tested on i386, amd64 and armhf 
 * Windows - tested with 32-bit Python and 32-bit OpenSSL running on 64-bit system
-* MacOS ?
+* MacOS X - tested on 10.10
 
 Supported Python implementations
 --------------------------------
