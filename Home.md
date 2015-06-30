@@ -1,6 +1,8 @@
 Ctypescrypto Wiki
 =================
 
+[[Python Package Index page|https://pypi.python.org/pypi/ctypescrypto/]]
+
 Supported platforms:
 --------------------
 
